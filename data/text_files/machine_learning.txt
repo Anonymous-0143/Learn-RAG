@@ -1,0 +1,13 @@
+Machine learning basics
+
+Machine a subset of -artificial' intelligence that enables systems to learn and improve
+from experience without being explicitly programmed. It focuses on developing computer programs
+that can access data and use it to learn for themselves.
+ypes of Machine Learning:
+I. Supervised Learning: Learning with labeled data
+II. Unsupervised Learning: Finding patterns in unlabeled data
+III. Reinforcement Learning: Learning through rewards and penalties
+
+Applications Include image recognition, speech procesing, and recommendation systems
+
+    
